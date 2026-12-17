@@ -1,10 +1,10 @@
 {
   "plan": "Free",
   "period": "weekly",
-  "used_percent": 4,
-  "remaining_percent": 96,
+  "used_percent": 8,
+  "remaining_percent": 92,
   "resets_at": "2026-12-21T18:29:00+09:00",
   "resets_display": "12/21 周一 18:29",
-  "updated_at": "2026-12-16T16:02:20+09:00",
-  "updated_display": "12/16 16:02"
+  "updated_at": "2026-12-17T16:02:29+09:00",
+  "updated_display": "12/17 16:02"
 }
